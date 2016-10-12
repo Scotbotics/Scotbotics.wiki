@@ -27,10 +27,10 @@ contains much of the base code needed for the TeleOp or Autonomous
   
  5. public void loop() {
         //Has the drive and servos loop
-        rightJoystickVal = gamepad1.right_stick_y;
-        leftJoystickVal = gamepad2.left_stick_y;
-        ryan.setPower(rightJoystickVal * fudge);
-        louis.setPower(leftJoystickVal * fudge);
+        rightJoystickVal = gamepad1.right_stick_y;  
+        leftJoystickVal = gamepad2.left_stick_y;  
+        ryan.setPower(rightJoystickVal * fudge);  
+        louis.setPower(leftJoystickVal * fudge);  
         
   How anything moves needs to be sed and this connects the value of the joysticks on the controller to it's own variable which then
   connects to the motor variable which connects to the motor configuration which connects to the actual motor, simple right?
